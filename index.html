@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVET · Portfolio</title>
+  <meta name="description" content="SVET portfolio: 3D models, builds, scripting, effects, animation and thumbnails.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="decor" aria-hidden="true"><img id="fond" alt=""><i class="trame"></i></div>
+
+  <header class="barre" id="barre">
+    <a class="marque" href="#accueil"><img id="logo-barre" alt=""><span data-t="identite.pseudo"></span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Sections"></nav>
+    <div class="statut" id="statut"><i></i><span></span></div>
+  </header>
+
+  <main>
+    <div id="page-accueil">
+      <section class="accueil" id="accueil">
+        <div class="osd haut" aria-hidden="true">PLAY ▶</div>
+        <div class="osd bas" aria-hidden="true">SP <span id="compteur">0:00:00</span></div>
+        <div class="accueil-contenu">
+          <img class="grand-logo" id="grand-logo" alt="">
+          <p class="sur" data-t="identite.surTitre"></p>
+          <h1 data-t="identite.titre"></h1>
+          <p class="machine"><span data-t="identite.prefixeMots"></span> <b id="mot"></b></p>
+          <p class="intro" data-t="identite.intro"></p>
+          <div class="boutons">
+            <a class="btn plein" href="#travaux">See my work <span aria-hidden="true">→</span></a>
+            <button class="btn verre" id="contact-haut" type="button"></button>
+          </div>
+          <dl class="chiffres" id="chiffres"></dl>
+        </div>
+      </section>
+
+      <section class="bloc" id="travaux">
+        <div class="large">
+          <h2 data-t="titreTravaux"></h2>
+          <p class="chapo" data-t="texteTravaux"></p>
+          <div class="cases" id="cases"></div>
+        </div>
+      </section>
+
+      <div class="defile" id="defile" aria-hidden="true">
+        <div class="piste" id="piste-1"></div>
+        <div class="piste inverse" id="piste-2"></div>
+      </div>
+
+      <section class="bloc" id="projets">
+        <div class="large">
+          <h2 data-t="projets.titre"></h2>
+          <div id="liste-projets"></div>
+        </div>
+      </section>
+
+      <section class="bloc voile" id="services">
+        <div class="large">
+          <h2 data-t="services.titre"></h2>
+          <p class="chapo" data-t="services.texte"></p>
+          <div class="services" id="liste-services"></div>
+        </div>
+      </section>
+
+      <section class="bloc" id="avis">
+        <div class="large"><h2>Reviews</h2><div class="systemes" id="liste-avis"></div></div>
+      </section>
+
+      <section class="bloc" id="conditions">
+        <div class="large etroit"><h2>Terms of service</h2><div id="liste-conditions"></div></div>
+      </section>
+
+      <section class="bloc" id="apropos">
+        <div class="large">
+          <h2 data-t="apropos.titre"></h2>
+          <div class="moi apparait">
+            <aside class="moi-fiche">
+              <img id="apropos-logo" alt="" loading="lazy">
+              <dl id="fiche"></dl>
+              <div class="volets" id="moi-images" hidden></div>
+            </aside>
+            <div class="moi-texte">
+              <p class="accroche" data-t="apropos.accroche"></p>
+              <div id="apropos-texte"></div>
+              <h3 data-t="apropos.titreOutils"></h3>
+              <ul class="outils" id="outils"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="rubriques"></div>
+
+    <section class="bloc contact" id="contact">
+      <div class="large etroit">
+        <h2 data-t="contactTitre"></h2>
+        <p class="chapo" data-t="contactTexte"></p>
+        <div class="contacts" id="liste-contacts"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied"><p id="pied"></p></footer>
+
+  <div class="visio" id="visio" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <div class="visio-scene" id="visio-scene"></div>
+    <div class="visio-bas">
+      <div><b id="visio-titre"></b><p id="visio-texte"></p></div>
+      <div class="visio-boutons">
+        <a id="visio-lien" target="_blank" rel="noopener" hidden>Open link</a>
+        <button type="button" id="visio-avant" aria-label="Previous image">←</button>
+        <button type="button" id="visio-apres" aria-label="Next image">→</button>
+        <button type="button" id="visio-fermer" aria-label="Close">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bulle" id="bulle" role="status"></div>
+  <noscript><p style="padding:2rem">Enable JavaScript to view the portfolio.</p></noscript>
+
+  <script src="contenu.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
