@@ -55,6 +55,21 @@ window.PORTFOLIO = {
     categories: [
       { nom: "Creatures",
         galeries: [
+          { titre: "Ear Stalker", travaux: [
+            { titre: "Ear Stalker", image: "images/r-earstalker-1.webp", outils: "Blender" },
+            { titre: "Ear Stalker · back", image: "images/r-earstalker-2.webp", outils: "Blender" },
+            { titre: "Ear Stalker · close-up", image: "images/r-earstalker-3.webp", outils: "Blender" }
+          ] },
+          { titre: "Spine Crawler", travaux: [
+            { titre: "Spine Crawler", image: "images/r-spinecrawler-1.webp", outils: "Blender" },
+            { titre: "Spine Crawler · back", image: "images/r-spinecrawler-2.webp", outils: "Blender" },
+            { titre: "Spine Crawler · close-up", image: "images/r-spinecrawler-3.webp", outils: "Blender" }
+          ] },
+          { titre: "The Silent One", travaux: [
+            { titre: "The Silent One", image: "images/r-silencieux-1.webp", outils: "Blender" },
+            { titre: "The Silent One · hunting", image: "images/r-silencieux-2.webp", outils: "Blender" },
+            { titre: "The Silent One · close-up", image: "images/r-silencieux-3.webp", outils: "Blender" }
+          ] },
           { titre: "The Smiling Man", travaux: [
             { titre: "The Smiling Man", image: "images/r-smileman-1.webp", outils: "Blender" },
             { titre: "The Smiling Man · side", image: "images/r-smileman-2.webp", outils: "Blender" },
@@ -121,7 +136,31 @@ window.PORTFOLIO = {
       },
       { nom: "Items",
         galeries: [
+          { titre: "Lights", travaux: [
+            { titre: "Flashlight", image: "images/r-torche-1.webp", outils: "Blender" },
+            { titre: "Golden flashlight", image: "images/r-torche-or-1.webp", outils: "Blender" },
+            { titre: "Signal lamp and storm lantern", image: "images/r-lanternes-1.webp", outils: "Blender" },
+            { titre: "Moth lantern", image: "images/r-papillon-1.webp", outils: "Blender" }
+          ] },
+          { titre: "Collectibles", travaux: [
+            { titre: "Bandaged doll", image: "images/r-poupee-1.webp", outils: "Blender" },
+            { titre: "Wind-up golden duck", image: "images/r-canard-1.webp", outils: "Blender" },
+            { titre: "Ward keys", image: "images/r-cles-1.webp", outils: "Blender" },
+            { titre: "Patient wristband", image: "images/r-bracelet-1.webp", outils: "Blender" },
+            { titre: "Gold vein stone", image: "images/r-pierre-or-1.webp", outils: "Blender" },
+            { titre: "Leather boots", image: "images/r-bottes-1.webp", outils: "Blender" }
+          ] },
+          { titre: "Abandoned hospital", travaux: [
+            { titre: "Hospital beds", image: "images/r-lits-1.webp", outils: "Blender" },
+            { titre: "Safe", image: "images/r-coffre-1.webp", outils: "Blender" }
+          ] },
+          { titre: "Abandoned factory", travaux: [
+            { titre: "Boiler and gear machine", image: "images/r-usine-1.webp", outils: "Blender" },
+            { titre: "Gear machine", image: "images/r-machine-1.webp", outils: "Blender" },
+            { titre: "Switchgear cabinet", image: "images/r-armoire-1.webp", outils: "Blender" }
+          ] },
           { titre: "Doors", travaux: [
+            { titre: "Emergency exit", image: "images/r-sortie-1.webp", outils: "Blender" },
             { titre: "Aircraft doors", image: "images/r-doors-1.webp", outils: "Blender" },
             { titre: "Armoured door", image: "images/r-armordoor-1.webp", outils: "Blender" },
             { titre: "Armoured door · back", image: "images/r-armordoor-2.webp", outils: "Blender" },
@@ -264,19 +303,51 @@ window.PORTFOLIO = {
     image: "images/cover-thumbnails.webp",
     categories: [
       { nom: "Thumbnails",
-        travaux: [
-          { titre: "The chase", image: "images/affiche-poursuite.webp", outils: "Blender" },
-          { titre: "The chase · no title", image: "images/affiche-poursuite-nu.webp", outils: "Blender" },
-          { titre: "The cabin", image: "images/affiche-cabine.webp", outils: "Blender" },
-          { titre: "The cabin · no title", image: "images/affiche-cabine-nu.webp", outils: "Blender" },
-          { titre: "The cockpit", image: "images/affiche-cockpit.webp", outils: "Blender" },
-          { titre: "The cockpit · no title", image: "images/affiche-cockpit-nu.webp", outils: "Blender" }
+        galeries: [
+          { titre: "NOISELESS", travaux: [
+            { titre: "The flooded tunnel", image: "images/noiseless-tunnel.webp", outils: "Blender" },
+            { titre: "The exit", image: "images/noiseless-fuite.webp", outils: "Blender" },
+            { titre: "Hiding in the locker", image: "images/noiseless-cachette.webp", outils: "Blender" },
+            { titre: "Under the water", image: "images/noiseless-sous-l-eau.webp", outils: "Blender" },
+            { titre: "The throw", image: "images/noiseless-pierre.webp", outils: "Blender" },
+            { titre: "Behind the door", image: "images/noiseless-oeil-porte.webp", outils: "Blender" },
+            { titre: "The ceiling", image: "images/noiseless-couloir.webp", outils: "Blender" },
+            { titre: "One of them is alive", image: "images/noiseless-micros.webp", outils: "Blender" },
+            { titre: "They can hear your mic", image: "images/noiseless-voix.webp", outils: "Blender" },
+            { titre: "The raft", image: "images/noiseless-radeau.webp", outils: "Blender" },
+            { titre: "The abyss", image: "images/noiseless-abime.webp", outils: "Blender" },
+            { titre: "The sheet", image: "images/noiseless-drap.webp", outils: "Blender" },
+            { titre: "The fan", image: "images/noiseless-ventilateur.webp", outils: "Blender" },
+            { titre: "The hand", image: "images/noiseless-porte.webp", outils: "Blender" }
+          ] },
+          { titre: "KEEP FLYING", travaux: [
+            { titre: "The chase", image: "images/affiche-poursuite.webp", outils: "Blender" },
+            { titre: "The chase · no title", image: "images/affiche-poursuite-nu.webp", outils: "Blender" },
+            { titre: "The cabin", image: "images/affiche-cabine.webp", outils: "Blender" },
+            { titre: "The cabin · no title", image: "images/affiche-cabine-nu.webp", outils: "Blender" },
+            { titre: "The cockpit", image: "images/affiche-cockpit.webp", outils: "Blender" },
+            { titre: "The cockpit · no title", image: "images/affiche-cockpit-nu.webp", outils: "Blender" }
+          ] }
         ]
       },
       { nom: "Icons",
-        travaux: [
-          { titre: "Game icon", image: "images/icone-jeu.webp", outils: "Blender" },
-          { titre: "Game icon · no title", image: "images/icone-jeu-nu.webp", outils: "Blender" }
+        galeries: [
+          { titre: "NOISELESS", travaux: [
+            { titre: "The silhouette", image: "images/noiseless-icone-silhouette.webp", outils: "Blender" },
+            { titre: "Behind you", image: "images/noiseless-icone-oreilles.webp", outils: "Blender" },
+            { titre: "The locker", image: "images/noiseless-icone-casier.webp", outils: "Blender" },
+            { titre: "Your mic is on", image: "images/noiseless-icone-micro.webp", outils: "Blender" },
+            { titre: "The giant eye", image: "images/noiseless-icone-oeil-geant.webp", outils: "Blender" },
+            { titre: "The ember hand", image: "images/noiseless-icone-main.webp", outils: "Blender" },
+            { titre: "Red corridor", image: "images/noiseless-icone-plafond.webp", outils: "Blender" },
+            { titre: "The shadow", image: "images/noiseless-icone-ombre.webp", outils: "Blender" },
+            { titre: "Not a sound", image: "images/noiseless-icone-terreur.webp", outils: "Blender" },
+            { titre: "The well", image: "images/noiseless-icone-bras.webp", outils: "Blender" }
+          ] },
+          { titre: "KEEP FLYING", travaux: [
+            { titre: "Game icon", image: "images/icone-jeu.webp", outils: "Blender" },
+            { titre: "Game icon · no title", image: "images/icone-jeu-nu.webp", outils: "Blender" }
+          ] }
         ]
       }
     ]
@@ -285,8 +356,10 @@ window.PORTFOLIO = {
 
   /* Bande d'images qui défile sur l'accueil. [] pour la retirer. */
   defile: [
+    "images/noiseless-tunnel.webp", "images/r-spinecrawler-1.webp", "images/noiseless-fuite.webp", "images/r-torche-or-1.webp",
     "images/affiche-cabine.webp", "images/r-hollow-3.webp", "images/interieur-prestige-cabine.webp",
     "images/r-fueltruck-1.webp", "images/r-s007-3.webp", "images/lobby-orage.webp",
+    "images/noiseless-sous-l-eau.webp", "images/r-earstalker-3.webp", "images/noiseless-couloir.webp", "images/r-lanternes-1.webp",
     "images/r-squawk-3.webp", "images/interieur-boneyard-cabine.webp", "images/r-delta-1.webp",
     "images/r-heli-2.webp"
   ],
@@ -296,6 +369,14 @@ window.PORTFOLIO = {
     titre: "Projects",
     nomMenu: "Projects",
     elements: [
+      {
+        nom: "NOISELESS",
+        type: "Roblox game · Horror · In development",
+        texte: "A horror game where the monsters hunt by sound, and they can hear your microphone. Stay quiet, hide and find the way out.",
+        points: ["Three original creatures", "Three chapters, including a factory and a hospital", "Monsters that react to noise and voice", "Props, thumbnails and icons made in Blender"],
+        image: "images/noiseless-tunnel.webp",
+        icone: "images/noiseless-icone-silhouette.webp"
+      },
       {
         nom: "KEEP FLYING",
         type: "Roblox game · Horror · Flight",
@@ -309,7 +390,7 @@ window.PORTFOLIO = {
       {
         nom: "More on the way",
         type: "In the works",
-        texte: "KEEP FLYING is one project among many. The next ones will show up here."
+        texte: "KEEP FLYING and NOISELESS are two projects among many. The next ones will show up here."
       }
     ]
   },
