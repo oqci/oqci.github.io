@@ -444,11 +444,13 @@ window.PORTFOLIO = {
     outils: [
       { nom: "Roblox Studio", logo: "images/outil-studio.png" },
       { nom: "Blender", logo: "images/outil-blender.png" },
+      { nom: "Photoshop", logo: "images/outil-photoshop.png" },
       { nom: "three.js", logo: "images/outil-three.png" },
       { nom: "Claude Code", logo: "images/outil-claude.png" },
       { nom: "Luau", logo: "images/outil-luau.png" },
       { nom: "Python", logo: "images/outil-python.png" },
       { nom: "Roblox Open Cloud", logo: "images/outil-roblox.png" },
+      { nom: "FL Studio", logo: "images/outil-flstudio.png" },
       { nom: "ElevenLabs", logo: "images/outil-elevenlabs.png" }
     ]
   },
