@@ -444,6 +444,7 @@ window.PORTFOLIO = {
     outils: [
       { nom: "Roblox Studio", logo: "images/outil-studio.png" },
       { nom: "Blender", logo: "images/outil-blender.png" },
+      { nom: "three.js", logo: "images/outil-three.png" },
       { nom: "Claude Code", logo: "images/outil-claude.png" },
       { nom: "Luau", logo: "images/outil-luau.png" },
       { nom: "Python", logo: "images/outil-python.png" },
